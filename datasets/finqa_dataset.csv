@@ -1,0 +1,11 @@
+context,question,answer
+"Company XYZ reported revenue of $1,250,000 in Q1 2024, which represents a 15% increase from Q4 2023. The net profit margin was 12.5%.","What was the revenue in Q1 2024?","1250000"
+"Apple Inc. reported quarterly earnings of $2.18 per share, beating analyst estimates of $2.10. The stock price increased by 8.5% after the announcement.","What was the earnings per share?","2.18"
+"Microsoft's cloud services division generated $25.7 billion in revenue, accounting for 45% of total company revenue. The operating margin was 42%.","What percentage of total revenue came from cloud services?","45%"
+"Tesla delivered 405,278 vehicles in Q3 2023, with Model Y accounting for 60% of deliveries. The average selling price was $47,200.","How many vehicles did Tesla deliver in Q3 2023?","405278"
+"Amazon's AWS segment reported revenue of $21.4 billion with a 30% year-over-year growth rate. The operating income was $5.4 billion.","What was AWS revenue?","21.4"
+"Google's parent company Alphabet reported advertising revenue of $59.6 billion, representing 78% of total revenue. The company's total revenue was $76.4 billion.","What was Alphabet's total revenue?","76.4"
+"Netflix added 2.4 million subscribers in Q4 2023, bringing total subscribers to 260.3 million. The average revenue per user was $16.50.","How many total subscribers did Netflix have at the end of Q4 2023?","260.3"
+"Meta's daily active users reached 2.11 billion, with 98% of users accessing the platform via mobile devices. The average revenue per user was $10.86.","How many daily active users did Meta have?","2.11"
+"Intel reported quarterly revenue of $14.0 billion, down 8% year-over-year. The gross margin was 45.1% and operating margin was 15.3%.","What was Intel's quarterly revenue?","14.0"
+"Oracle reported cloud revenue of $4.6 billion, up 25% year-over-year. The total quarterly revenue was $12.4 billion with a net income of $2.4 billion.","What was Oracle's cloud revenue?","4.6"
